@@ -1,0 +1,9 @@
+{
+  "name": "ai-context-kit-lite-ts",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "start": "npx tsx src/cliEntrypoint.ts",
+    "test": "npx tsx --test tests/*.test.ts"
+  }
+}

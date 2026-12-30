@@ -1,0 +1,17 @@
+{
+  "asitVersion": "0.8",
+  "permanentId": "015-ai-codebase-context-kit",
+  "repoNumber": 15,
+  "stack": "node-ts",
+  "edition": "lite",
+  "pipelineStages": [
+    "Repo scanner",
+    "parsers/chunker",
+    "symbol graph",
+    "context packer",
+    "CLI"
+  ],
+  "verificationStrategy": "Fixture repos; parser coverage; relevance evaluation; large-repo memory tests",
+  "dagAcyclic": true,
+  "invariant": "IncorrectReuse == 0"
+}
